@@ -21,12 +21,12 @@ Hice estudios de sitio para fibra óptica, medí rumas de mineral en las minas y
 ## Proyectos
 
 <p>
-  <a href="https://github.com/cristianadauto-ctrl/agroconecta-mantaro"><picture><source media="(prefers-color-scheme: dark)" srcset="img/agroconecta-oscuro.webp"><img src="img/agroconecta-claro.webp" alt="AgroConecta Mantaro: del productor del valle al comprador, con QR" width="400"></picture></a>
-  <a href="https://github.com/cristianadauto-ctrl/QhatuPeruu"><picture><source media="(prefers-color-scheme: dark)" srcset="img/qhatuperu-oscuro.webp"><img src="img/qhatuperu-claro.webp" alt="QhatuPerú: compras, guías y stock de un negocio" width="400"></picture></a>
-  <a href="https://github.com/cristianadauto-ctrl/gestion-tesis-upla"><picture><source media="(prefers-color-scheme: dark)" srcset="img/tesis-oscuro.webp"><img src="img/tesis-claro.webp" alt="Gestión de Tesis: el trámite completo, del plan al título" width="400"></picture></a>
-  <a href="https://www.grutem.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/grutem-oscuro.webp"><img src="img/grutem-claro.webp" alt="GRUTEM: web y marca de una empresa de grúas" width="400"></picture></a>
-  <a href="https://adauto.tech/demos/supervolks/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="img/supervolks-oscuro.webp"><img src="img/supervolks-claro.webp" alt="Club Super Volks: un escarabajo 3D que giras con el dedo" width="400"></picture></a>
-  <a href="https://adauto.tech/#fotogrametria-namballe"><picture><source media="(prefers-color-scheme: dark)" srcset="img/namballe-oscuro.webp"><img src="img/namballe-claro.webp" alt="Fotogrametría Namballe: vuelos con dron para electrificación rural" width="400"></picture></a>
+  <a href="https://github.com/cristianadauto-ctrl/agroconecta-mantaro"><picture><source media="(prefers-color-scheme: dark)" srcset="img/agroconecta-oscuro.webp"><img src="img/agroconecta-claro.webp" alt="AgroConecta Mantaro: del productor del valle al comprador, con QR" width="360"></picture></a>
+  <a href="https://github.com/cristianadauto-ctrl/QhatuPeruu"><picture><source media="(prefers-color-scheme: dark)" srcset="img/qhatuperu-oscuro.webp"><img src="img/qhatuperu-claro.webp" alt="QhatuPerú: compras, guías y stock de un negocio" width="360"></picture></a>
+  <a href="https://github.com/cristianadauto-ctrl/gestion-tesis-upla"><picture><source media="(prefers-color-scheme: dark)" srcset="img/tesis-oscuro.webp"><img src="img/tesis-claro.webp" alt="Gestión de Tesis: el trámite completo, del plan al título" width="360"></picture></a>
+  <a href="https://www.grutem.com"><picture><source media="(prefers-color-scheme: dark)" srcset="img/grutem-oscuro.webp"><img src="img/grutem-claro.webp" alt="GRUTEM: web y marca de una empresa de grúas" width="360"></picture></a>
+  <a href="https://adauto.tech/demos/supervolks/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="img/supervolks-oscuro.webp"><img src="img/supervolks-claro.webp" alt="Club Super Volks: un escarabajo 3D que giras con el dedo" width="360"></picture></a>
+  <a href="https://adauto.tech/#fotogrametria-namballe"><picture><source media="(prefers-color-scheme: dark)" srcset="img/namballe-oscuro.webp"><img src="img/namballe-claro.webp" alt="Fotogrametría Namballe: vuelos con dron para electrificación rural" width="360"></picture></a>
 </p>
 
 <details>
